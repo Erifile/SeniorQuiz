@@ -1,2 +1,2 @@
 # SeniorQuiz
-teamwork. Web-site with tests about programming languages
+teamwork. Web-site with simple tests about programming languages
