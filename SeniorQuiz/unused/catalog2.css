@@ -1,0 +1,113 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* S GAMELAB */
+
+main
+{
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+h1
+{
+  justify-self: center;
+}
+.games
+{
+  justify-self: center;
+    width: 80vw;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));  /* 1арг - кол-во столбцов (грубо говоря - бесконечное. пока места доч. блокам хватает - новой строчки не будет. 2арг - ширина столбцов. */
+    gap: 10px;
+}
+
+.games > div
+{
+    border: 2px solid #6bad14;
+    border-radius: 5px;
+    height: 250px;
+    width: 250px;
+}
+.gameCard{
+  background-image: url(../media/IThand.png);
+  background-size: cover;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.game-img
+{
+  position: absolute;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+.searchFilters
+{
+  display: flex;
+  width: 100vw;
+  justify-content: space-evenly;
+}
+
+.description, .genre
+{
+  color: black;
+}
+  .popup {
+    display: none;
+    position: fixed;
+    width: 35%;
+    height: 40%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    background-color: #fff;
+    border: 2px solid #333;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 1000;
+  }
+  
+
+  /* Стиль для фона затемнения */
+  .overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999; /* должен быть выше осн. контента, но ниже popup */
+  }
+

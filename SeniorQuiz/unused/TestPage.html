@@ -1,0 +1,102 @@
+<?
+session_start();
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SeniorQuiz | Тестирование</title>
+</head>
+<body>
+    <header>
+        <h1>SeniorQuiz</h1>
+        <a href="index.php">На главную</a>
+    </header>
+    <main>
+        <div class="Test">
+        <p><b>1. Что произойдет при выполнении следующего запроса?</b><br>
+  <code>SELECT name, salary FROM employees;</code></p>
+  <p><label><input type="radio" name="q1" value="a"> A) Будут удалены столбцы name и salary</label></p>
+  <p><label><input type="radio" name="q1" value="b"> B) Из таблицы выберутся только имена и зарплаты сотрудников</label></p>
+  <p><label><input type="radio" name="q1" value="c"> C) Создастся новая таблица с указанными полями</label></p>
+  <p><label><input type="radio" name="q1" value="d"> D) Произойдет поиск сотрудников без зарплаты</label></p>
+
+  <p><b>2. С помощью какого ключевого слова можно выбрать только уникальные значения?</b></p>
+  <p><label><input type="radio" name="q2" value="a"> A) DISTINCT</label></p>
+  <p><label><input type="radio" name="q2" value="b"> B) UNIQUE</label></p>
+  <p><label><input type="radio" name="q2" value="c"> C) DIFFERENT</label></p>
+  <p><label><input type="radio" name="q2" value="d"> D) SINGLE</label></p>
+  
+
+  <p><b>3. Изучите код. Какую задачу он решает?</b><br>
+  <code>SELECT * FROM products WHERE price &lt;= 100;</code></p>
+  <p><label><input type="radio" name="q3" value="a"> A) Выводит первые 100 товаров из списка</label></p>
+  <p><label><input type="radio" name="q3" value="b"> B) Показывает все данные о товарах с ценой 100 и ниже</label></p>
+  <p><label><input type="radio" name="q3" value="c"> C) Увеличивает цену всех товаров на 100</label></p>
+  <p><label><input type="radio" name="q3" value="d"> D) Удаляет товары дешевле 100</label></p>
+
+
+  <p><b>4. Как расшифровывается аббревиатура SQL?</b></p>
+  <p><label><input type="radio" name="q4" value="a"> A) Structured Query Language</label></p>
+  <p><label><input type="radio" name="q4" value="b"> B) Simple Query Layout</label></p>
+  <p><label><input type="radio" name="q4" value="c"> C) Standard Question List</label></p>
+  <p><label><input type="radio" name="q4" value="d"> D) Strong Query Logic</label></p>
+
+  <p><b>5. Какая команда используется для добавления новых данных в таблицу?</b></p>
+  <p><label><input type="radio" name="q5" value="a"> A) UPDATE</label></p>
+  <p><label><input type="radio" name="q5" value="b"> B) INSERT INTO</label></p>
+  <p><label><input type="radio" name="q5" value="c"> C) ADD RECORD</label></p>
+  <p><label><input type="radio" name="q5" value="d"> D) APPEND</label></p>
+
+  <p><b>6. Какой оператор используется для поиска по маске?</b><br>
+  <code>WHERE name LIKE 'A%';</code></p>
+  <p><label><input type="radio" name="q6" value="a"> A) CONTAINS</label></p>
+  <p><label><input type="radio" name="q6" value="b"> B) SEARCH</label></p>
+  <p><label><input type="radio" name="q6" value="c"> C) LIKE</label></p>
+  <p><label><input type="radio" name="q6" value="d"> D) MATCH</label></p>
+
+  <p><b>7. Как отсортировать результат запроса от большего к меньшему?</b></p>
+  <p><label><input type="radio" name="q7" value="a"> A) ORDER BY DESC</label></p>
+  <p><label><input type="radio" name="q7" value="b"> B) SORT BY DOWN</label></p>
+  <p><label><input type="radio" name="q7" value="c"> C) ORDER BY BACK</label></p>
+  <p><label><input type="radio" name="q7" value="d"> D) GROUP BY DESC</label></p>
+
+  <p><b>8. Какая функция используется для подсчета общего количества записей?</b></p>
+  <p><label><input type="radio" name="q8" value="a"> A) SUM()</label></p>
+  <p><label><input type="radio" name="q8" value="b"> B) COUNT()</label></p>
+  <p><label><input type="radio" name="q8" value="c"> C) TOTAL()</label></p>
+  <p><label><input type="radio" name="q8" value="d"> D) ROWS()</label></p>
+
+  <p><b>9. В чем главная особенность команды TRUNCATE в отличие от DELETE?</b></p>
+  <p><label><input type="radio" name="q9" value="a"> A) TRUNCATE удаляет только структуру таблицы</label></p>
+  <p><label><input type="radio" name="q9" value="b"> B) TRUNCATE удаляет данные намного быстрее, но не позволяет удалять строки по одной</label></p>
+  <p><label><input type="radio" name="q9" value="c"> C) TRUNCATE требует подтверждения для каждой строки</label></p>
+  <p><label><input type="radio" name="q9" value="d"> D) Между ними нет никакой разницы</label></p>
+
+  <p><b>10. Проанализируйте запрос. Когда заказ попадет в выборку?</b><br>
+  <code>SELECT * FROM orders WHERE status = 'new' AND amount &gt; 500;</code></p>
+  <p><label><input type="radio" name="q10" value="a"> A) Если он либо новый, либо его сумма больше 500</label></p>
+  <p><label><input type="radio" name="q10" value="b"> B) Только если это новый заказ и его сумма одновременно больше 500</label></p>
+  <p><label><input type="radio" name="q10" value="c"> C) Если сумма заказа ровно 500</label></p>
+  <p><label><input type="radio" name="q10" value="d"> D) Если статус заказа не равен 'new'</label></p>
+
+  <p><b>11. Вам нужно сбросить начальное значение AUTO_INCREMENT. Какой запрос верный?</b></p>
+  <p><label><input type="radio" name="q11" value="a"> A) UPDATE TABLE users SET AUTO_INCREMENT = 1;</label></p>
+  <p><label><input type="radio" name="q11" value="b"> B) ALTER TABLE users AUTO_INCREMENT = 1;</label></p>
+  <p><label><input type="radio" name="q11" value="c"> C) MODIFY users START WITH 1;</label></p>
+  <p><label><input type="radio" name="q11" value="d"> D) RESET COUNTER users;</label></p>
+
+  <p><b>12. МИНИ-КЕЙС: Какой тип JOIN найдет клиентов, которые ничего не покупали?</b></p>
+  <p><label><input type="radio" name="q12" value="a"> A) INNER JOIN</label></p>
+  <p><label><input type="radio" name="q12" value="b"> B) LEFT JOIN (с проверкой на NULL в правой таблице)</label></p>
+  <p><label><input type="radio" name="q12" value="c"> C) CROSS JOIN</label></p>
+  <p><label><input type="radio" name="q12" value="d"> D) FULL OUTER JOIN (без условий)</label></p>
+
+  <p><input type="submit" value="Отправить ответы"></p>
+        </div>
+    </main>
+        <footer>
+        </footer>
+</body>
+</html>
